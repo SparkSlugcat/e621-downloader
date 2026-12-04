@@ -114,7 +114,7 @@ python e6_artist.py --from-manifest e6_artist_manifest.json --pick 2-4
 > `%APPDATA%\E621Downloader\config.json`，建议仅在私人电脑上勾选）。
 > 站点可选 `e621.net` 或 `e926.net`（后者内容更安全、更少）。
 
-### 代理
+### 代理选项
 
 在「代理」一栏三选一：
 
@@ -372,7 +372,7 @@ The index used by `--pick` is exactly the number shown by `--dry-run`.
 > `%APPDATA%\E621Downloader\config.json`; recommended only on a private machine).
 > The site can be set to `e621.net` or `e926.net` (the latter is safer and smaller).
 
-### Proxy
+### Proxy options
 
 Pick one of the three options in the "Proxy" field:
 
