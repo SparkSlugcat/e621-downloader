@@ -16,7 +16,7 @@
 | 方式 | 适合 | 怎么做 |
 |---|---|---|
 | ① 独立 exe | 不想安装 Python | 从 [Releases](https://github.com/SparkSlugcat/e621-downloader/releases/latest) 下载 `E621Downloader.exe`，双击运行 |
-| ② `启动.bat` | 本机已有 Python | 双击项目目录里的 `启动.bat`（以 `pythonw` 启动，不显示命令行窗口） |
+| ② 启动脚本 | 本机已有 Python | 双击 `launch.bat` 或 `启动.bat`（两者等价，以 `pythonw` 启动，不显示命令行窗口） |
 | ③ 命令行 | 需要看报错信息 | 在项目目录执行 `python app.py` |
 
 界面打开后，顶部需要填两样东西：**API 凭据**与**代理**。前者留空也能用（游客身份，
@@ -191,7 +191,7 @@ python app.py --proxy http://127.0.0.1:你的端口
 
 | 现象 | 去哪查 |
 |---|---|
-| 双击 `启动.bat` **完全没反应**（无窗口启动，报错看不到） | TROUBLESHOOTING §1 —— 在 cmd 里跑 `python app.py` 看报错 |
+| 双击 `启动.bat` / `launch.bat` **完全没反应**（无窗口启动，报错看不到） | TROUBLESHOOTING §1 —— 在 cmd 里跑 `python app.py` 看报错 |
 | `'python' 不是内部或外部命令` | TROUBLESHOOTING §3 —— 配 `PYTHON_EXE` |
 | `ModuleNotFoundError: No module named ...` | TROUBLESHOOTING §2 —— `python -m pip install requests` |
 | `DLL load failed while importing _tkinter` | TROUBLESHOOTING §1 —— `conda install -n 你的环境 tk` |
@@ -213,7 +213,8 @@ python app.py --proxy http://127.0.0.1:你的端口
 ├── KNOWN_ISSUES.md     # 已知问题与已修复记录
 ├── assets/          # 图标与封面图
 ├── LICENSE          # MIT 许可证
-├── 启动.bat          # 双击运行图形界面
+├── launch.bat       # 双击运行图形界面（ASCII 文件名，任何系统都能显示）
+├── 启动.bat         # 同上，转发到 launch.bat
 └── build_exe.bat    # 打包 exe 的脚本（可选）
 ```
 
@@ -266,7 +267,7 @@ Three ways to start; pick whichever suits you:
 | Option | For | How |
 |---|---|---|
 | ① Standalone exe | You'd rather not install Python | Download `E621Downloader.exe` from [Releases](https://github.com/SparkSlugcat/e621-downloader/releases/latest) and double-click it |
-| ② `启动.bat` | Python is already installed | Double-click `启动.bat` in the project folder (launches with `pythonw`, no console window) |
+| ② Launcher script | Python is already installed | Double-click `launch.bat` or `启动.bat` — same thing (launches with `pythonw`, no console window) |
 | ③ Command line | You need to see error messages | Run `python app.py` in the project folder |
 
 Once the window opens, two things go at the top: the **API credentials** and the **proxy**.
@@ -453,7 +454,7 @@ and how to file a bug.
 
 | Symptom | Where to look |
 |---|---|
-| Double-clicking `启动.bat` does **nothing at all** (console-less start hides the error) | TROUBLESHOOTING §1 — run `python app.py` in a cmd window |
+| Double-clicking `启动.bat` / `launch.bat` does **nothing at all** (console-less start hides the error) | TROUBLESHOOTING §1 — run `python app.py` in a cmd window |
 | `'python' is not recognized` | TROUBLESHOOTING §3 — set `PYTHON_EXE` |
 | `ModuleNotFoundError: No module named ...` | TROUBLESHOOTING §2 — `python -m pip install requests` |
 | `DLL load failed while importing _tkinter` | TROUBLESHOOTING §1 — `conda install -n YOUR_ENV tk` |
@@ -475,7 +476,8 @@ and how to file a bug.
 ├── KNOWN_ISSUES.md     # known issues and fixed-item log
 ├── assets/          # icon and README banner
 ├── LICENSE          # MIT
-├── 启动.bat          # double-click to launch the GUI
+├── launch.bat       # double-click to launch the GUI (ASCII name, any locale)
+├── 启动.bat         # same thing; forwards to launch.bat
 └── build_exe.bat    # optional exe build script
 ```
 
